@@ -1,0 +1,11 @@
+{
+  "name": "my-ai-toolkit",
+  "owner": { "name": "liat159" },
+  "plugins": [
+    {
+      "name": "everyday",
+      "source": "./plugins/everyday",
+      "description": "Everyday personal skills, starting with the weekly home planner"
+    }
+  ]
+}
