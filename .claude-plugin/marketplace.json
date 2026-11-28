@@ -1,11 +1,22 @@
 {
   "name": "my-ai-toolkit",
+  "description": "Personal Claude Code plugins: everyday, QA and writing helpers",
   "owner": { "name": "liat159" },
   "plugins": [
     {
       "name": "everyday",
       "source": "./plugins/everyday",
       "description": "Everyday personal skills, starting with the weekly home planner"
+    },
+    {
+      "name": "qa-tools",
+      "source": "./plugins/qa-tools",
+      "description": "QA helpers: test plans and bug reports"
+    },
+    {
+      "name": "writing-tools",
+      "source": "./plugins/writing-tools",
+      "description": "Writing helpers: proofreading and summarizing"
     }
   ]
 }

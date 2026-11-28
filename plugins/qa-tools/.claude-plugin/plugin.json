@@ -1,0 +1,6 @@
+{
+  "name": "qa-tools",
+  "description": "QA helpers: test plans and bug reports",
+  "version": "0.1.0",
+  "author": { "name": "liat159" }
+}
